@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Web personal de J. Carlos Rigo, supervisor ITV, técnico de automoción y desarrollador web en formación.">
+  <title>J. Carlos Rigo | JCR Dev</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-shell">
+    <div class="accent-block accent-left" aria-hidden="true"></div>
+    <div class="accent-block accent-right" aria-hidden="true"></div>
+
+    <header class="site-header" data-header>
+      <a class="brand" href="#inicio" aria-label="Ir al inicio">
+        <span>JCR</span> Dev
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" data-nav-toggle>
+        <i data-lucide="menu"></i>
+      </button>
+
+      <nav class="site-nav" aria-label="Navegación principal" data-nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#experiencia">Experiencia</a>
+        <a href="#contacto" class="nav-cta">Contacto</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio">
+        <div class="hero-copy reveal">
+          <span class="label">Hola, soy</span>
+          <h1>J. Carlos Rigo</h1>
+          <p class="hero-title">Supervisor ITV · Técnico de automoción · Desarrollador web en formación</p>
+          <p class="hero-text">De la automoción al desarrollo web: precisión técnica, método y soluciones bien construidas.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="mailto:juan.carlos.rigo@gmail.com">
+              <i data-lucide="send"></i>
+              Contactar
+            </a>
+            <a class="button button-outline" href="#proyectos">
+              <i data-lucide="briefcase"></i>
+              Mi trabajo
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <img src="https://github.com/JCarlosRigo.png" alt="Foto de perfil de J. Carlos Rigo">
+          <div class="line-art line-one"></div>
+          <div class="line-art line-two"></div>
+          <a class="scroll-cue" href="#sobre-mi" aria-label="Bajar a sobre mí">
+            <i data-lucide="arrow-down"></i>
+          </a>
+        </div>
+      </section>
+
+      <section class="about section-grid" id="sobre-mi">
+        <div class="about-image reveal">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80" alt="Mesa de trabajo con ordenador y código">
+          <div class="experience-badge">
+            <span>10+</span>
+            años de experiencia
+          </div>
+        </div>
+
+        <div class="about-content reveal">
+          <span class="section-kicker">Sobre mí</span>
+          <h2>Perfil técnico con mentalidad web.</h2>
+          <p>Soy un profesional con más de 10 años de experiencia en automoción, inspección técnica de vehículos, mantenimiento industrial y gestión de equipos.</p>
+          <p>Actualmente trabajo como jefe de equipo en ITV, coordinando personal, organizando el flujo de trabajo, resolviendo incidencias técnicas y asegurando el cumplimiento de procedimientos internos y normativos.</p>
+
+          <div class="skill-bars" aria-label="Nivel de enfoque profesional">
+            <div class="skill-row">
+              <div><span>Supervisión ITV</span><strong>95%</strong></div>
+              <progress value="95" max="100">95%</progress>
+            </div>
+            <div class="skill-row">
+              <div><span>Automoción y diagnóstico</span><strong>90%</strong></div>
+              <progress value="90" max="100">90%</progress>
+            </div>
+            <div class="skill-row">
+              <div><span>HTML, CSS y responsive</span><strong>78%</strong></div>
+              <progress value="78" max="100">78%</progress>
+            </div>
+            <div class="skill-row">
+              <div><span>JavaScript y Git</span><strong>65%</strong></div>
+              <progress value="65" max="100">65%</progress>
+            </div>
+          </div>
+
+          <div class="about-actions">
+            <a class="button button-primary" href="#contacto">Contrátame</a>
+            <a class="button button-outline" href="#experiencia">Experiencia</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="services section-stack" id="servicios">
+        <div class="section-heading reveal">
+          <span class="section-kicker">Servicios</span>
+          <h2>Qué puedo aportar</h2>
+          <p>Una mezcla poco común de criterio técnico, organización real de equipos y aprendizaje frontend aplicado.</p>
+        </div>
+
+        <div class="service-grid">
+          <article class="service-card active reveal">
+            <i data-lucide="monitor-smartphone"></i>
+            <h3>Webs responsive</h3>
+            <p>Maquetación HTML/CSS moderna, clara y adaptada a móvil, tablet y escritorio.</p>
+          </article>
+          <article class="service-card reveal">
+            <i data-lucide="layout-template"></i>
+            <h3>Landing pages</h3>
+            <p>Estructuras visuales profesionales para presentar servicios, proyectos o marca personal.</p>
+          </article>
+          <article class="service-card reveal">
+            <i data-lucide="git-branch"></i>
+            <h3>Git y organización</h3>
+            <p>Proyectos ordenados con estructura limpia, control de versiones y buenas prácticas.</p>
+          </article>
+          <article class="service-card reveal">
+            <i data-lucide="settings"></i>
+            <h3>Perfil técnico</h3>
+            <p>Experiencia en procesos, normativa, diagnóstico, seguridad y resolución de incidencias.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="stats">
+        <div class="stat-item reveal">
+          <strong>10+</strong>
+          <span>Años de experiencia</span>
+        </div>
+        <div class="stat-item featured reveal">
+          <strong>68</strong>
+          <span>Proyectos de práctica</span>
+        </div>
+        <div class="stat-item reveal">
+          <strong>30</strong>
+          <span>Herramientas y procesos</span>
+        </div>
+        <div class="stat-item reveal">
+          <strong>06</strong>
+          <span>Áreas profesionales</span>
+        </div>
+      </section>
+
+      <section class="portfolio section-stack" id="proyectos">
+        <div class="section-heading reveal">
+          <span class="section-kicker">Portfolio</span>
+          <h2>Proyectos destacados</h2>
+          <p>Proyectos personales y maquetaciones que refuerzan mi transición hacia el desarrollo web.</p>
+        </div>
+
+        <div class="portfolio-grid">
+          <article class="portfolio-item reveal">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=80" alt="Proyecto de portfolio web">
+            <div>
+              <span>Marca personal</span>
+              <h3>Portfolio JCR Dev</h3>
+            </div>
+          </article>
+          <article class="portfolio-item reveal">
+            <img src="https://images.unsplash.com/photo-1523438097201-512ae7d59c44?auto=format&fit=crop&w=900&q=80" alt="Invitación de boda digital">
+            <div>
+              <span>Proyecto personal</span>
+              <h3>Invitación de boda</h3>
+            </div>
+          </article>
+          <article class="portfolio-item reveal">
+            <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?auto=format&fit=crop&w=900&q=80" alt="Maquetación frontend desde diseño">
+            <div>
+              <span>Frontend</span>
+              <h3>Maquetaciones Figma</h3>
+            </div>
+          </article>
+          <article class="portfolio-item portfolio-note reveal">
+            <span>Actualmente</span>
+            <h3>Construyendo una base sólida en HTML, CSS, SASS, JavaScript, Git, Linux y Node.js.</h3>
+          </article>
+        </div>
+      </section>
+
+      <section class="experience section-stack" id="experiencia">
+        <div class="section-heading reveal">
+          <span class="section-kicker">Trayectoria</span>
+          <h2>Experiencia profesional</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <span>2025 - Actualidad</span>
+            <h3>Jefe de equipo ITV · Itevebasa</h3>
+            <p>Coordinación de equipo, flujo de vehículos, apoyo técnico, gestión de incidencias y control de procedimientos.</p>
+          </article>
+          <article class="timeline-item reveal">
+            <span>2024 - Actualidad</span>
+            <h3>Mecánico de barcos · Mercanautic</h3>
+            <p>Mantenimiento, reparación de embarcaciones, diagnóstico de averías y apoyo en taller náutico.</p>
+          </article>
+          <article class="timeline-item reveal">
+            <span>2015 - 2025</span>
+            <h3>Inspector ITV · Grupo SGS</h3>
+            <p>Inspección técnica de vehículos, verificación de sistemas, equipos de inspección, normativa y atención al cliente.</p>
+          </article>
+          <article class="timeline-item reveal">
+            <span>2010 - 2015</span>
+            <h3>Mantenimiento y gestión operativa</h3>
+            <p>Mantenimiento industrial, reparación de maquinaria, gestión de equipo y primeras prácticas en automoción.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact" id="contacto">
+        <div class="contact-inner reveal">
+          <span class="section-kicker">Disponible para proyectos</span>
+          <h2>Hablemos de una web clara, moderna y bien construida.</h2>
+          <div class="contact-actions">
+            <a class="button button-primary" href="mailto:juan.carlos.rigo@gmail.com">
+              <i data-lucide="mail"></i>
+              Email
+            </a>
+            <a class="button button-outline" href="https://github.com/JCarlosRigo" target="_blank" rel="noreferrer">
+              <i data-lucide="github"></i>
+              GitHub
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span data-year></span> J. Carlos Rigo · JCR Dev</p>
+      <a href="#inicio">Volver arriba</a>
+    </footer>
+  </div>
+
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
